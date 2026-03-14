@@ -1,0 +1,28 @@
+title: Alberto Cardenas
+description: Data Engineer & Data Analyst, Researcher & Book Author | Creator of PardoX & Lyger PHP | Founder of Paranormal 3:33 |
+baseurl: ""
+url: "https://betoalien.com"
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+# Navigation
+nav_sort: case_sensitive
+
+# Search
+search_enabled: true
+
+# Footer
+footer_content: "Copyright &copy; 2026 Alberto Cardenas. Distributed under the MIT License."
+
+# Color scheme
+color_scheme: dark
+
+# Aux links in header
+aux_links:
+  "GitHub":
+    - "https://github.com/betoalien/"
+
+aux_links_new_tab: true
