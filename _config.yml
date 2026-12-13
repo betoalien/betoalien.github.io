@@ -1,28 +1,52 @@
 title: Alberto Cardenas
-description: Data Engineer & Data Analyst, Researcher & Book Author | Creator of PardoX & Lyger PHP | Founder of Paranormal 3:33 |
+description: Senior Data Analyst & Data Engineer | Creator of PardoX & Lyger PHP | Researcher & Book Author | Founder of Paranormal 3:33
 baseurl: ""
 url: "https://betoalien.com"
+lang: en
 
-remote_theme: just-the-docs/just-the-docs
+remote_theme: just-the-docs/just-the-docs@v0.10.1
 
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
 
-# Navigation
+logo: "/assets/images/profile.jpg"
+favicon_ico: "/assets/images/profile.jpg"
+
+# Social card / SEO
+author: Alberto Cardenas
+image: /assets/images/og.jpg
+twitter:
+  username: albertocardenas
+social:
+  name: Alberto Cardenas
+  links:
+    - https://github.com/betoalien
+    - https://www.linkedin.com/in/albertocardenasd/
+    - https://mastodon.social/@betoalien
+    - https://infosec.exchange/@betoalien
+    - https://x.com/albertocardenas
+    - https://albertocardenas.substack.com/
+    - https://albertocardenasdom.medium.com/
+    - https://www.amazon.com.mx/stores/Alberto-Cardenas/author/B0BVLPHVV9
+
 nav_sort: case_sensitive
-
-# Search
 search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
 
-# Footer
+color_scheme: dark
+callouts:
+  note:
+    title: Note
+    color: purple
+
 footer_content: "Copyright &copy; 2026 Alberto Cardenas. Distributed under the MIT License."
 
-# Color scheme
-color_scheme: dark
-
-# Aux links in header
 aux_links:
+  "PardoX":
+    - "https://pardox.io/"
   "GitHub":
     - "https://github.com/betoalien/"
-
 aux_links_new_tab: true

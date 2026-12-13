@@ -2,24 +2,78 @@
 layout: default
 title: Home
 nav_order: 1
+description: "Alberto Cardenas — Senior Data Analyst & Data Engineer, creator of PardoX and Lyger PHP."
+permalink: /
 ---
 
-# Alberto Cárdenas
-**Data Engineer & Data Analyst, Researcher & Book Author | Creator of PardoX & Lyger PHP | Founder of Paranormal 3:33 |**
+<div class="hero">
+  <img class="avatar" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Alberto Cardenas">
+  <div class="hero-text">
+    <h1>Alberto Cárdenas</h1>
+    <p class="tagline"><strong>Senior Data Analyst &amp; Data Engineer</strong> · Creator of PardoX &amp; Lyger PHP · Researcher &amp; Book Author · Founder of Paranormal 3:33</p>
+    <ul class="chips">
+      <li>Rust</li><li>Python</li><li>Spark · Scala</li><li>Snowflake</li><li>AWS</li><li>Kafka · Airflow · dbt</li><li>Tableau · Superset</li><li>AI Agents</li>
+    </ul>
+  </div>
+</div>
 
-Welcome to my personal workspace. I specialize in designing resilient architectures and building tools that break the speed limits of data processing and software engineering. 
+Welcome to my personal workspace. For 10+ years I've built analytics, BI and data platforms for Fortune 500 clients in U.S. environments: I started in Tableau, SQL and executive BI, and grew into data engineering: production ETL/ELT pipelines, Snowflake and AWS platforms, backend data services and AI-assisted analytics.
 
-If it involves Rust, Zero-Copy data handoffs, or breaking monolithic paradigms, you are in the right place.
+If it involves Rust, zero-copy data handoffs, or breaking monolithic paradigms, you are in the right place.
+
+[View my experience](experience){: .btn .btn-purple .mr-2 }
+[GitHub](https://github.com/betoalien){: .btn }
 
 ---
 
 ## 🚀 Featured Projects
 
-### [pardoX](https://pardox.io/)
-An out-of-core, high-performance data engine powered by Rust. Zero-copy, zero-bloat. Built for the modern data engineer who refuses to spin up a Spark cluster (or close their web browser) just to process a million-row dataset.
+<div class="cards featured">
+  <a class="card" href="https://pardox.io/" target="_blank" rel="noopener">
+    <div class="card-title">PardoX</div>
+    <div class="card-url">pardox.io</div>
+    <p>Open-source, out-of-core DataFrame engine with a Rust core and Python, Node.js and PHP SDKs. Zero-copy reads (~4.6 GB/s on .prdx), SIMD (AVX2/NEON), native DB connectors and WebGPU sorting. A single-node alternative to spinning up Spark for 1M–640M+ rows. <code>pip install pardox</code></p>
+  </a>
+  <a class="card" href="https://lygerphp.com/" target="_blank" rel="noopener">
+    <div class="card-title">Lyger PHP Framework</div>
+    <div class="card-url">lygerphp.com</div>
+    <p>A high-performance PHP framework powered by Rust FFI: memory safety, speed and true concurrent processing for the PHP ecosystem. Built for ultra-fast APIs and data-serving backends. Always-alive, zero-copy.</p>
+  </a>
+</div>
 
-### [Lyger PHP Framework](https://lygerphp.com/)
-A high-performance PHP framework powered by Rust FFI. Bringing memory safety, blazing speed, and true concurrent processing to the PHP ecosystem. Always-Alive, Zero-Copy.
+➡️ Learn more at **[www.pardox.io](https://www.pardox.io)** and **[www.lygerphp.com](https://www.lygerphp.com)**.
+
+---
+
+## 🌐 My Websites
+
+<div class="cards">
+  <a class="card" href="https://www.albertocardenas.com" target="_blank" rel="noopener">
+    <div class="card-title">albertocardenas.com</div>
+    <div class="card-url">www.albertocardenas.com</div>
+    <p>My main personal site.</p>
+  </a>
+  <a class="card" href="https://www.albertocardenas.de" target="_blank" rel="noopener">
+    <div class="card-title">albertocardenas.de</div>
+    <div class="card-url">www.albertocardenas.de</div>
+    <p>Professional profile: data engineering &amp; analytics.</p>
+  </a>
+  <a class="card" href="https://www.albertocardenas.rs" target="_blank" rel="noopener">
+    <div class="card-title">albertocardenas.rs</div>
+    <div class="card-url">www.albertocardenas.rs</div>
+    <p>Rust work and systems engineering.</p>
+  </a>
+  <a class="card" href="https://www.paranormal333.com" target="_blank" rel="noopener">
+    <div class="card-title">Paranormal 3:33</div>
+    <div class="card-url">www.paranormal333.com</div>
+    <p>Paranormal research project I founded.</p>
+  </a>
+  <a class="card" href="https://www.albertoparanormal.com" target="_blank" rel="noopener">
+    <div class="card-title">Alberto Paranormal</div>
+    <div class="card-url">www.albertoparanormal.com</div>
+    <p>Talks, speaking agenda and research.</p>
+  </a>
+</div>
 
 ---
 
@@ -27,11 +81,16 @@ A high-performance PHP framework powered by Rust FFI. Bringing memory safety, bl
 
 I'm always open to discussing data architecture, state machines in ETLs, and how to push hardware to its absolute limits.
 
-* **GitHub:** [@betoalien](https://github.com/betoalien)
-* **LinkedIn:** [Alberto Cárdenas](https://linkedin.com/in/albertocardenas) 
-* **Email:** `iam {at} albertocardenas.com`
+| | |
+|:--|:--|
+| **GitHub** | [@betoalien](https://github.com/betoalien) |
+| **LinkedIn** | [Alberto Cárdenas](https://www.linkedin.com/in/albertocardenasd/) |
+| **Mastodon** | [@betoalien@mastodon.social](https://mastodon.social/@betoalien){: rel="me"} |
+| **Infosec.exchange** | [@betoalien@infosec.exchange](https://infosec.exchange/@betoalien){: rel="me"} |
+| **X** | [@albertocardenas](https://x.com/albertocardenas) |
+| **Substack** | [albertocardenas.substack.com](https://albertocardenas.substack.com/) |
+| **Medium** | [@albertocardenasdom](https://albertocardenasdom.medium.com/) |
+| **Amazon (Author)** | [My books on Amazon](https://www.amazon.com.mx/stores/Alberto-Cardenas/author/B0BVLPHVV9) |
+| **Email** | `iam {at} albertocardenas.com` |
 
-<br>
-<p align="center">
-  <i>"Writing code that works is easy. Engineering systems that know how to fail gracefully is the real challenge."</i>
-</p>
+<p class="quote">"Writing code that works is easy. Engineering systems that know how to fail gracefully is the real challenge."</p>
