@@ -21,7 +21,8 @@ Welcome to my personal workspace. For 10+ years I've built analytics, BI and dat
 
 If it involves Rust, zero-copy data handoffs, or breaking monolithic paradigms, you are in the right place.
 
-[View my experience](experience){: .btn .btn-purple .mr-2 }
+[Request my résumé](mailto:iam@albertocardenas.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
+[LinkedIn](https://www.linkedin.com/in/albertocardenasd/){: .btn .mr-2 }
 [GitHub](https://github.com/betoalien){: .btn }
 
 ---
@@ -73,6 +74,16 @@ If it involves Rust, zero-copy data handoffs, or breaking monolithic paradigms, 
     <div class="card-url">www.albertoparanormal.com</div>
     <p>Talks, speaking agenda and research.</p>
   </a>
+</div>
+
+---
+
+<div class="cta" markdown="1">
+### 📄 Hiring or need a data engineer?
+I'm open to remote roles and consulting with U.S. and LATAM teams. Ask for my up-to-date résumé and I'll send it over.
+
+[Request my résumé](mailto:iam@albertocardenas.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
+[See my LinkedIn](https://www.linkedin.com/in/albertocardenasd/){: .btn }
 </div>
 
 ---
