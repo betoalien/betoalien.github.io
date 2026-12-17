@@ -21,7 +21,7 @@ Welcome to my personal workspace. For 10+ years I've built analytics, BI and dat
 
 If it involves Rust, zero-copy data handoffs, or breaking monolithic paradigms, you are in the right place.
 
-[Request my résumé](mailto:iam@albertocardenas.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
+[Request my résumé](mailto:iam@betoalien.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
 [LinkedIn](https://www.linkedin.com/in/albertocardenasd/){: .btn .mr-2 }
 [GitHub](https://github.com/betoalien){: .btn }
 
@@ -82,7 +82,7 @@ If it involves Rust, zero-copy data handoffs, or breaking monolithic paradigms, 
 ### 📄 Hiring or need a data engineer?
 I'm open to remote roles and consulting with U.S. and LATAM teams. Ask for my up-to-date résumé and I'll send it over.
 
-[Request my résumé](mailto:iam@albertocardenas.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
+[Request my résumé](mailto:iam@betoalien.com?subject=R%C3%A9sum%C3%A9%20request%20-%20betoalien.com){: .btn .btn-purple .mr-2 }
 [See my LinkedIn](https://www.linkedin.com/in/albertocardenasd/){: .btn }
 </div>
 
@@ -102,6 +102,18 @@ I'm always open to discussing data architecture, state machines in ETLs, and how
 | **Substack** | [albertocardenas.substack.com](https://albertocardenas.substack.com/) |
 | **Medium** | [@albertocardenasdom](https://albertocardenasdom.medium.com/) |
 | **Amazon (Author)** | [My books on Amazon](https://www.amazon.com.mx/stores/Alberto-Cardenas/author/B0BVLPHVV9) |
-| **Email** | `iam {at} albertocardenas.com` |
+| **Email** | `iam {at} betoalien.com` |
+| **PGP key** | [Download public key (betoalien.asc)](https://pgp.betoalien.com/betoalien.asc) · [fingerprint](https://pgp.betoalien.com/betoalien.txt) |
+
+🔐 **Encrypted email welcome.** Import my public key and verify the fingerprint before writing:
+
+```
+D293 F3F7 253E 7CE8 2F1C  7220 D2A7 CCB4 5380 131A
+```
+
+```bash
+curl -s https://pgp.betoalien.com/betoalien.asc | gpg --import
+gpg --fingerprint iam@betoalien.com
+```
 
 <p class="quote">"Writing code that works is easy. Engineering systems that know how to fail gracefully is the real challenge."</p>
